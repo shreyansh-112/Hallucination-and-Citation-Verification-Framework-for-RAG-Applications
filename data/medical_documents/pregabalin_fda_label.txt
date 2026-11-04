@@ -1,0 +1,12 @@
+DOCUMENT: PREGABALIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Neuropathic pain (diabetic, postherpetic, spinal cord injury), fibromyalgia, partial onset seizures.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Neuropathy: 50 mg three times daily (150 mg/day), titrate to 300 mg/day within 1 week (max 600 mg/day). Renal adjustment required.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to pregabalin.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Angioedema, peripheral edema, respiratory depression with CNS depressants, abuse potential (Schedule V).

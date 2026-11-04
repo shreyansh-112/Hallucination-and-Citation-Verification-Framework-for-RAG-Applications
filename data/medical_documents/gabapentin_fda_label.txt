@@ -1,0 +1,12 @@
+DOCUMENT: GABAPENTIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Postherpetic neuralgia, adjunctive therapy for partial onset seizures, neuropathic pain.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Starting dose: 300 mg three times daily (900 mg/day). Titrate to 1800 mg to 3600 mg daily in 3 divided doses. Mandatory renal adjustment.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to gabapentin.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Respiratory depression with opioids or in COPD/elderly, dizziness, somnolence, suicidal behavior.

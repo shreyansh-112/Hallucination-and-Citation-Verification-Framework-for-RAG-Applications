@@ -1,0 +1,13 @@
+DOCUMENT: AMOXICILLIN-CLAVULANATE (AUGMENTIN) FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Beta-lactamase producing bacterial infections: sinusitis, otitis media, lower respiratory infections, animal bites.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 500/125 mg q12h, or 875/125 mg q12h, or 1000 mg ER twice daily with meals.
+Pediatrics: 25-45 mg/kg/day divided q12h.
+
+SECTION: CONTRAINDICATIONS
+History of amoxicillin-clavulanate-associated cholestatic jaundice or hepatic dysfunction. Severe penicillin allergy.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Hepatotoxicity, severe diarrhea, pseudomembranous colitis.

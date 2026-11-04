@@ -1,0 +1,13 @@
+DOCUMENT: CEFTRIAXONE SODIUM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Lower respiratory infections, meningitis, pyelonephritis, pelvic inflammatory disease, gonorrhea, sepsis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 1 g to 2 g IV/IM once daily (max 4 g/day). Gonorrhea: 500 mg IM single dose. Meningitis: 2 g IV q12h.
+Neonates: strictly contraindicated with IV calcium.
+
+SECTION: CONTRAINDICATIONS
+Hyperbilirubinemic neonates and premature neonates. Concomitant IV calcium solutions in neonates <= 28 days (fatal precipitate risk).
+
+SECTION: WARNINGS AND PRECAUTIONS
+Immune-mediated hemolytic anemia, CDAD, biliary sludging.

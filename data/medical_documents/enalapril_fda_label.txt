@@ -1,0 +1,12 @@
+DOCUMENT: ENALAPRIL MALEATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, heart failure, asymptomatic left ventricular dysfunction.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Hypertension: 5 mg to 40 mg daily in 1 or 2 doses. Heart failure: 2.5 mg twice daily, titrate to 10-20 mg twice daily.
+
+SECTION: CONTRAINDICATIONS
+Pregnancy, history of ACEI-associated angioedema, concurrent sacubitril within 36 hours.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Fetal injury and death, angioedema, hyperkalemia, hypotension.

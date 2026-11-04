@@ -1,0 +1,12 @@
+DOCUMENT: METRONIDAZOLE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Trichomoniasis, amebiasis, anaerobic bacterial infections, bacterial vaginosis, C. difficile.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 500 mg q8h or 500 mg twice daily for 7 days. Trichomoniasis: 2 g single dose. Max 4 g/day.
+
+SECTION: CONTRAINDICATIONS
+ALCOHOL CONSUMPTION IS PROHIBITED during treatment and for 3 days after (severe disulfiram reaction). First trimester pregnancy in trichomoniasis.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Disulfiram reaction with alcohol, peripheral neuropathy, encephalopathy with prolonged use.

@@ -1,0 +1,12 @@
+DOCUMENT: CLONAZEPAM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Panic disorder, seizure disorders (absence, Lennox-Gastaut, myoclonic).
+
+SECTION: DOSAGE AND ADMINISTRATION
+Seizures: 0.5 mg three times daily, titrate to max 20 mg/day. Panic disorder: 0.25 mg twice daily, titrate to 1 mg/day (max 4 mg/day).
+
+SECTION: CONTRAINDICATIONS
+Severe liver disease, acute narrow-angle glaucoma.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Respiratory depression with opioids, dependence, suicidal ideation, withdrawal status epilepticus on sudden cessation.

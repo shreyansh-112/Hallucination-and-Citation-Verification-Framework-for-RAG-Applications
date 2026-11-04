@@ -1,0 +1,12 @@
+DOCUMENT: DICLOFENAC SODIUM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Osteoarthritis, rheumatoid arthritis, ankylosing spondylitis, acute pain.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 50 mg twice or three times daily, or 75 mg twice daily. Max: 150 mg/day.
+
+SECTION: CONTRAINDICATIONS
+Severe renal failure, active GI ulcer, post-CABG surgery, aspirin triad asthma.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Liver enzyme elevations (hepatotoxicity), cardiovascular thrombosis, GI bleeding.

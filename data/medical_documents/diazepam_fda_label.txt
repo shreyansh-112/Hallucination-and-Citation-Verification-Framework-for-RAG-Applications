@@ -1,0 +1,12 @@
+DOCUMENT: DIAZEPAM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Anxiety, acute alcohol withdrawal agitation, muscle spasm, status epilepticus.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Anxiety: 2 mg to 10 mg 2-4 times daily. Alcohol withdrawal: 10 mg 3-4 times on Day 1. Status epilepticus: 5-10 mg IV slowly q10-15min (max 30 mg).
+
+SECTION: CONTRAINDICATIONS
+Severe respiratory insufficiency, severe hepatic impairment, myasthenia gravis, sleep apnea, narrow-angle glaucoma.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Co-use with opioids causes fatal respiratory depression. Addiction, physical dependence, withdrawal seizures.

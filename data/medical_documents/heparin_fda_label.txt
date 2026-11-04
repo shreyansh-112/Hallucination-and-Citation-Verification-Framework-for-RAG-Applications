@@ -1,0 +1,12 @@
+DOCUMENT: HEPARIN SODIUM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Prophylaxis and treatment of venous thrombosis, pulmonary embolism, atrial fibrillation with embolization, DIC.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Treatment of VTE: Initial IV bolus 80 units/kg, then continuous infusion 18 units/kg/hr titrated to target aPTT (1.5-2.5x control).
+
+SECTION: CONTRAINDICATIONS
+Severe thrombocytopenia, active bleeding where blood coagulation cannot be monitored.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Heparin-induced thrombocytopenia (HIT/HITT) which can cause fatal arterial/venous thrombosis, major hemorrhage, osteoporosis with long-term use.

@@ -1,0 +1,12 @@
+DOCUMENT: EPLERENONE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Heart failure post-MI with reduced EF, hypertension.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Heart failure: 25 mg once daily, titrate to 50 mg once daily within 4 weeks. Hypertension: 50 mg once or twice daily.
+
+SECTION: CONTRAINDICATIONS
+Serum potassium > 5.5 mEq/L, severe renal impairment (CrCl < 30 mL/min), co-administration with strong CYP3A4 inhibitors.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Hyperkalemia (especially in diabetics with microalbuminuria or renal insufficiency).

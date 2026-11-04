@@ -1,0 +1,12 @@
+DOCUMENT: COLCHICINE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Acute gout flares, familial Mediterranean fever (FMF), gout flare prophylaxis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Acute gout flare: 1.2 mg at first sign, followed by 0.6 mg 1 hour later (max 1.8 mg over 1 hour). Do not repeat course for at least 3 days.
+
+SECTION: CONTRAINDICATIONS
+Severe renal or hepatic impairment when combined with strong CYP3A4 inhibitors (clarithromycin) or P-gp inhibitors (causes fatal toxicity).
+
+SECTION: WARNINGS AND PRECAUTIONS
+Narrow therapeutic window. Fatal toxicity with overdose. Myelosuppression, rhabdomyolysis and neuromuscular toxicity when combined with statins.

@@ -1,0 +1,12 @@
+DOCUMENT: CLINDAMYCIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Anaerobic infections, MRSA skin infections, dental infections, toxic shock syndrome.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 150 mg to 450 mg orally q6h, or IV 600 mg to 1200 mg/day divided q6-8h.
+
+SECTION: CONTRAINDICATIONS
+History of regional enteritis, ulcerative colitis, or antibiotic-associated colitis.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Clostridioides difficile colitis (CDAD) which can be fatal.

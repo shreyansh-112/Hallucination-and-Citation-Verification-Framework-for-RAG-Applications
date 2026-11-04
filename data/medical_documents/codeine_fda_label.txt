@@ -1,0 +1,13 @@
+DOCUMENT: CODEINE SULFATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Mild to moderate pain.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 15 mg to 60 mg q4h as needed (max 360 mg/day).
+Pediatrics: Strictly contraindicated in children < 12 years and post-tonsillectomy < 18 years.
+
+SECTION: CONTRAINDICATIONS
+Children under 12 years, post-tonsillectomy/adenoidectomy in pediatrics, severe respiratory depression.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Death in ultra-rapid metabolizers (CYP2D6), respiratory depression, dependence.

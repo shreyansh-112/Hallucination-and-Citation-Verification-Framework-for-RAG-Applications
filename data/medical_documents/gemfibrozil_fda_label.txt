@@ -1,0 +1,12 @@
+DOCUMENT: GEMFIBROZIL FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Severe hypertriglyceridemia (Type IV and V) at risk of pancreatitis, coronary heart disease reduction.
+
+SECTION: DOSAGE AND ADMINISTRATION
+600 mg orally twice daily, 30 minutes before morning and evening meals.
+
+SECTION: CONTRAINDICATIONS
+Severe renal impairment, hepatic dysfunction, pre-existing gallbladder disease. Concurrent statins (simvastatin) strictly contraindicated.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Rhabdomyolysis (severe when combined with statins), gallstones, acute appendicitis risk.

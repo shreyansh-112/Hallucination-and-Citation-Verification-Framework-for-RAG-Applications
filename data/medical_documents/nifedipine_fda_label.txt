@@ -1,0 +1,12 @@
+DOCUMENT: NIFEDIPINE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, chronic stable angina, vasospastic angina.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Extended-release: 30 mg to 90 mg once daily. Max 90-120 mg/day depending on formulation. Never use immediate-release for hypertensive emergency.
+
+SECTION: CONTRAINDICATIONS
+Cardiogenic shock, concurrent strong CYP3A4 inducers. Immediate-release contraindicated in acute MI.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Hypotension, peripheral edema, reflex tachycardia with immediate-release form.

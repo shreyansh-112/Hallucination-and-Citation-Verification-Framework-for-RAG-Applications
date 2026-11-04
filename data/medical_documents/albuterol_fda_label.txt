@@ -1,0 +1,12 @@
+DOCUMENT: ALBUTEROL (SALBUTAMOL) SULFATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Bronchospasm in asthma and COPD, exercise-induced bronchospasm prevention.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Inhalation aerosol: 2 inhalations (90 mcg/puff, 180 mcg total) q4-6h as needed. Exercise: 2 puffs 15-30 min prior.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to albuterol.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Paradoxical bronchospasm (life-threatening), tachycardia, palpitations, hypokalemia, tremors.

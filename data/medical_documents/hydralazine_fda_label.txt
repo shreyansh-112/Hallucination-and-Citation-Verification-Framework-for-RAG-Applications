@@ -1,0 +1,12 @@
+DOCUMENT: HYDRALAZINE HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Essential hypertension, heart failure (in combination with isosorbide dinitrate).
+
+SECTION: DOSAGE AND ADMINISTRATION
+Hypertension: 10 mg four times daily for 2-4 days, then 25 mg 4 times daily up to 50 mg 4 times daily (max 300 mg/day).
+
+SECTION: CONTRAINDICATIONS
+Coronary artery disease (can induce angina or MI), mitral valvular rheumatic heart disease.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Drug-induced systemic lupus erythematosus (SLE) syndrome (especially at doses >200 mg/day or slow acetylators), reflex tachycardia.

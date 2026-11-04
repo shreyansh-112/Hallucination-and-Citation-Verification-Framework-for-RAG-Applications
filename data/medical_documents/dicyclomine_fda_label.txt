@@ -1,0 +1,13 @@
+DOCUMENT: DICYCLOMINE HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Functional bowel/irritable bowel syndrome (IBS).
+
+SECTION: DOSAGE AND ADMINISTRATION
+Initial: 20 mg up to 4 times daily, increase to 40 mg 4 times daily after 1 week if tolerated.
+Pediatrics: Strictly contraindicated in infants < 6 months.
+
+SECTION: CONTRAINDICATIONS
+Infants < 6 months (causes respiratory collapse). Glaucoma, obstructive uropathy, severe ulcerative colitis, myasthenia gravis.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Anticholinergic psychosis, delirium, hyperthermia, paralytic ileus.

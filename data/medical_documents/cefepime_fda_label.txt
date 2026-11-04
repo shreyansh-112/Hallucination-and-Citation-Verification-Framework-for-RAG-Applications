@@ -1,0 +1,12 @@
+DOCUMENT: CEFEPIME HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Pneumonia, febrile neutropenia, complicated UTIs, intra-abdominal infections.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 1 g to 2 g IV q8-12h for 7 to 10 days. Mandatory dose reduction in renal impairment.
+
+SECTION: CONTRAINDICATIONS
+Severe hypersensitivity to cephalosporins, penicillins, or beta-lactams.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Neurotoxicity (encephalopathy, myoclonus, seizures), particularly in unadjusted renal impairment.

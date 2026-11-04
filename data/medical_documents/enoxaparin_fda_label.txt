@@ -1,0 +1,12 @@
+DOCUMENT: ENOXAPARIN SODIUM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+DVT prophylaxis, DVT/PE inpatient treatment, acute STEMI and unstable angina / NSTEMI.
+
+SECTION: DOSAGE AND ADMINISTRATION
+DVT treatment: 1 mg/kg SQ q12h OR 1.5 mg/kg SQ q24h. Prophylaxis: 30 mg SQ q12h or 40 mg SQ q24h. CrCl < 30 mL/min: 1 mg/kg once daily.
+
+SECTION: CONTRAINDICATIONS
+Active major bleeding, history of immune-mediated heparin-induced thrombocytopenia (HIT) within past 100 days.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Spinal/epidural hematomas with lumbar puncture or spinal anesthesia causing permanent paralysis. Major hemorrhage.

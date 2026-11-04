@@ -1,0 +1,12 @@
+DOCUMENT: MOXIFLOXACIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Community-acquired pneumonia, acute sinusitis, complicated intra-abdominal infections.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 400 mg once daily orally or IV for 5 to 14 days. No renal dose adjustment required.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to quinolones. Avoid in patients with known prolongation of QT interval or uncorrected hypokalemia.
+
+SECTION: WARNINGS AND PRECAUTIONS
+QT prolongation, tendon rupture, peripheral neuropathy, hepatotoxicity.

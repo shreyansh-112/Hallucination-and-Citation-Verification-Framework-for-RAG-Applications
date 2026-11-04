@@ -1,0 +1,12 @@
+DOCUMENT: ESOMEPRAZOLE MAGNESIUM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+GERD, erosive esophagitis healing, H. pylori triple therapy, NSAID-induced ulcer prevention.
+
+SECTION: DOSAGE AND ADMINISTRATION
+20 mg to 40 mg once daily at least 1 hour before eating for 4 to 8 weeks.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to esomeprazole/benzimidazoles. Concomitant rilpivirine.
+
+SECTION: WARNINGS AND PRECAUTIONS
+C. difficile colitis, bone fractures, hypomagnesemia, acute interstitial nephritis.

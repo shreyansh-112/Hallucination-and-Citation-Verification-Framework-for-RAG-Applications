@@ -1,0 +1,12 @@
+DOCUMENT: MELOXICAM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Osteoarthritis, rheumatoid arthritis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 7.5 mg once daily. Max dose: 15 mg once daily. Doses >15 mg increase risk without added efficacy.
+
+SECTION: CONTRAINDICATIONS
+Severe renal failure not on dialysis, active GI bleed, third trimester pregnancy.
+
+SECTION: WARNINGS AND PRECAUTIONS
+GI perforation, ulceration, bleeding, renal papillary necrosis.

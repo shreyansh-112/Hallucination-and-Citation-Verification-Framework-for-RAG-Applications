@@ -1,0 +1,12 @@
+DOCUMENT: DILTIAZEM HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, chronic stable angina, atrial fibrillation/flutter rate control.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Oral ER: 120 mg to 360 mg once daily (up to 480 mg/day for angina). IV: 0.25 mg/kg bolus over 2 min, then infusion 5-15 mg/hr.
+
+SECTION: CONTRAINDICATIONS
+Sick sinus syndrome, second- or third-degree AV block, severe hypotension (<90 mmHg systolic), acute MI with pulmonary congestion.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Bradycardia, heart block, heart failure exacerbation, peripheral edema.

@@ -1,0 +1,12 @@
+DOCUMENT: GLIMEPIRIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Type 2 diabetes mellitus glycemic control.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Starting dose: 1 mg to 2 mg once daily with breakfast. Titrate by 1-2 mg q1-2weeks to max 8 mg once daily.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to glimepiride or sulfonamides, type 1 diabetes, DKA.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Severe prolonged hypoglycemia, hemolytic anemia in G6PD deficiency.

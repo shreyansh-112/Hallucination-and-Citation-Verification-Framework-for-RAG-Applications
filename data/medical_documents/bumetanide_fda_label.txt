@@ -1,0 +1,12 @@
+DOCUMENT: BUMETANIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Edema associated with congestive heart failure, hepatic, and renal disease.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 0.5 mg to 2 mg orally once daily, can repeat in 4-5 hours up to max 10 mg/day (40x more potent than furosemide by weight).
+
+SECTION: CONTRAINDICATIONS
+Anuria, hepatic coma, severe electrolyte depletion.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Severe dehydration, electrolyte imbalance, ototoxicity, encephalopathy in hepatic cirrhosis.

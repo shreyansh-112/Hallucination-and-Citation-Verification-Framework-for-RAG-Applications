@@ -1,0 +1,12 @@
+DOCUMENT: RAMIPRIL FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, heart failure post-MI, reduction in risk of MI, stroke, and cardiovascular death.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Initial dose: 2.5 mg once daily, titrate to maintenance 5 mg to 10 mg once daily.
+
+SECTION: CONTRAINDICATIONS
+Pregnancy, angioedema history, co-administration with neprilysin inhibitors (sacubitril).
+
+SECTION: WARNINGS AND PRECAUTIONS
+Fetal toxicity, angioedema, hyperkalemia, renal impairment.

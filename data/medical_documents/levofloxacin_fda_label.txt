@@ -1,0 +1,12 @@
+DOCUMENT: LEVOFLOXACIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Community-acquired pneumonia, hospital pneumonia, complicated UTIs, pyelonephritis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 500 mg or 750 mg once daily orally or IV for 5-14 days. Mandatory renal adjustment for CrCl < 50 mL/min.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to levofloxacin or other fluoroquinolones.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Tendonitis, tendon rupture, CNS excitation/hallucinations, QT prolongation, dysglycemia.

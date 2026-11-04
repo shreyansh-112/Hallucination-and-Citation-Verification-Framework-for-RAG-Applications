@@ -1,0 +1,12 @@
+DOCUMENT: IPRATROPIUM BROMIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Bronchospasm associated with COPD (chronic bronchitis and emphysema), rhinorrhea.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Inhalation: 2 inhalations (17 mcg/puff, 34 mcg total) 4 times daily (max 12 inhalations/24 hours).
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to ipratropium, atropine, or its derivatives.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Paradoxical bronchospasm, acute narrow-angle glaucoma precipitation if sprayed into eyes, urinary retention.

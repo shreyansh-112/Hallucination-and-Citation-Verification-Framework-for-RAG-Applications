@@ -1,0 +1,13 @@
+DOCUMENT: AMOXICILLIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Ear, nose, throat, respiratory, skin, and genitourinary bacterial infections.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 500 mg q12h or 250 mg q8h; severe: 875 mg q12h or 500 mg q8h.
+Pediatrics: 25-45 mg/kg/day q12h; otitis media high dose: 80-90 mg/kg/day divided q12h.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity / anaphylaxis to penicillins or beta-lactams.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Serious anaphylaxis, Clostridioides difficile-associated diarrhea (CDAD).

@@ -1,0 +1,12 @@
+DOCUMENT: ALLOPURINOL FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Gout prophylaxis, uric acid nephropathy, prevention of tumor lysis syndrome hyperuricemia.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Gout: Initial 100 mg daily, titrate weekly by 100 mg to target serum uric acid < 6 mg/dL (typical 200-300 mg/day, max 800 mg/day). Renal adjust.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to allopurinol (re-challenge after severe reaction is contraindicated).
+
+SECTION: WARNINGS AND PRECAUTIONS
+Allopurinol Hypersensitivity Syndrome (AHS) with Stevens-Johnson syndrome, TEN, eosinophilia, and liver/renal failure (high risk in HLA-B*5801).

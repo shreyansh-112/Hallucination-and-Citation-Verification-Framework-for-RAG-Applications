@@ -1,0 +1,12 @@
+DOCUMENT: ISOSORBIDE MONONITRATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Prevention of angina pectoris due to coronary artery disease.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Immediate-release: 20 mg twice daily given 7 hours apart (to provide nitrate-free interval). ER: 30 mg to 120 mg once daily in morning.
+
+SECTION: CONTRAINDICATIONS
+Concurrent use with phosphodiesterase-5 (PDE-5) inhibitors (sildenafil, tadalafil) - causes catastrophic fatal hypotension.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Severe hypotension, syncope, nitrate tolerance if nitrate-free interval is not maintained.

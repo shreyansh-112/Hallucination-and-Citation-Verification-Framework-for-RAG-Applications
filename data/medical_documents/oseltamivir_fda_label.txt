@@ -1,0 +1,12 @@
+DOCUMENT: OSELTAMIVIR PHOSPHATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Treatment and prophylaxis of acute uncomplicated influenza A and B (must initiate within 48h of onset).
+
+SECTION: DOSAGE AND ADMINISTRATION
+Treatment: 75 mg orally twice daily for 5 days. Prophylaxis: 75 mg once daily for 10 to 42 days. Renal (CrCl 30-60): 30 mg twice daily.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to oseltamivir.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Neuropsychiatric events (delirium, self-injury, hallucinations), severe skin reactions. Not a substitute for annual influenza vaccination.

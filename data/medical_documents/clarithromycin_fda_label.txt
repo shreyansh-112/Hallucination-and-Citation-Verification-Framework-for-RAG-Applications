@@ -1,0 +1,13 @@
+DOCUMENT: CLARITHROMYCIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Pharyngitis, acute sinusitis, bronchitis, skin infections, H. pylori eradication.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 250 mg to 500 mg q12h for 7-14 days. H. pylori: 500 mg q12h with amoxicillin and PPI for 14 days.
+Renal (CrCl < 30): reduce dose by 50%.
+
+SECTION: CONTRAINDICATIONS
+Concurrent pimozide, cisapride, ergotamine, simvastatin/lovastatin. History of QT prolongation.
+
+SECTION: WARNINGS AND PRECAUTIONS
+QT prolongation, ventricular arrhythmias, embryo-fetal toxicity, myopathy with statins.

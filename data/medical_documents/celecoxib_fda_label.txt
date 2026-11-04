@@ -1,0 +1,12 @@
+DOCUMENT: CELECOXIB FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Osteoarthritis, rheumatoid arthritis, acute pain, ankylosing spondylitis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 100 mg to 200 mg once or twice daily. Max daily dose: 400 mg/day.
+
+SECTION: CONTRAINDICATIONS
+Sulfonamide allergy, severe hepatic impairment, post-CABG surgery.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Cardiovascular events, stroke, serious skin reactions (Stevens-Johnson syndrome).

@@ -1,0 +1,12 @@
+DOCUMENT: PIOGLITAZONE HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Type 2 diabetes mellitus glycemic control.
+
+SECTION: DOSAGE AND ADMINISTRATION
+15 mg to 30 mg orally once daily. May titrate to max 45 mg once daily.
+
+SECTION: CONTRAINDICATIONS
+Black box warning: NYHA Class III or IV heart failure (causes fluid retention). Active bladder cancer.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Congestive heart failure exacerbation, peripheral edema, bladder cancer risk, bone fractures in females.

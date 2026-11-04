@@ -1,0 +1,12 @@
+DOCUMENT: PREDNISONE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Inflammatory conditions, autoimmune diseases, allergic disorders, hematologic diseases.
+
+SECTION: DOSAGE AND ADMINISTRATION
+5 mg to 60 mg orally daily depending on disease severity. High dose burst: 40-60 mg/day tapered over 5-14 days.
+
+SECTION: CONTRAINDICATIONS
+Systemic fungal infections, hypersensitivity.
+
+SECTION: WARNINGS AND PRECAUTIONS
+HPA axis suppression, acute adrenal crisis on sudden withdrawal, immunosuppression, hyperglycemia, peptic ulcer, osteoporosis.

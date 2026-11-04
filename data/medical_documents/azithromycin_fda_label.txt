@@ -1,0 +1,13 @@
+DOCUMENT: AZITHROMYCIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Community-acquired pneumonia, COPD exacerbations, sinusitis, streptococcal pharyngitis, chlamydia.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 500 mg single dose on Day 1, then 250 mg daily Days 2-5 (total 1.5 g). Chlamydia: 1000 mg single dose.
+Pediatrics: 10 mg/kg Day 1, then 5 mg/kg Days 2-5.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to macrolides, history of cholestatic jaundice with azithromycin.
+
+SECTION: WARNINGS AND PRECAUTIONS
+QT prolongation, torsades de pointes, hepatotoxicity, CDAD.

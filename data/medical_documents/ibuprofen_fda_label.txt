@@ -1,0 +1,13 @@
+DOCUMENT: IBUPROFEN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Mild to moderate pain, fever, rheumatoid arthritis, osteoarthritis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 200 mg to 400 mg q4-6h as needed. Max OTC daily dose: 1200 mg (up to 3200 mg/day for arthritis under supervision).
+Pediatrics: 5 mg/kg to 10 mg/kg q6-8h (max 40 mg/kg/day).
+
+SECTION: CONTRAINDICATIONS
+Severe renal failure/impairment, active peptic ulcer, third trimester of pregnancy, post-CABG surgery.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Cardiovascular thrombotic events, serious GI bleeding, and acute renal decompensation.

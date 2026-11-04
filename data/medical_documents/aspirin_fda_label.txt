@@ -1,0 +1,14 @@
+DOCUMENT: ASPIRIN (ACETYLSALICYLIC ACID) FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Mild to moderate pain, fever, secondary prevention of MI and ischemic stroke.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Pain/fever: 325 mg to 650 mg q4-6h (max 4000 mg/day).
+Cardiovascular prevention: 75 mg to 81 mg once daily.
+Acute coronary syndrome: 162 mg to 325 mg chewed immediately.
+
+SECTION: CONTRAINDICATIONS
+Children/teenagers with viral illness (Reye's syndrome risk). Severe bleeding disorders, active ulcer.
+
+SECTION: WARNINGS AND PRECAUTIONS
+GI bleeding and ulceration, bronchospasm in aspirin-sensitive asthma.

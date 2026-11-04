@@ -1,0 +1,12 @@
+DOCUMENT: MONTELUKAST SODIUM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Chronic asthma prophylaxis, exercise bronchoconstriction prevention, allergic rhinitis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults & >=15y: 10 mg once daily in the evening. 6-14y: 5 mg chewable daily. 2-5y: 4 mg daily.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to montelukast.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Serious neuropsychiatric events (suicidal ideation, depression, aggressive behavior, hallucinations). Not for acute attacks.

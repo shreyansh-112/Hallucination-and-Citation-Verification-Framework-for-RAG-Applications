@@ -1,0 +1,12 @@
+DOCUMENT: ESCITALOPRAM OXALATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Major depressive disorder, generalized anxiety disorder (GAD).
+
+SECTION: DOSAGE AND ADMINISTRATION
+10 mg once daily, may increase to max 20 mg once daily after at least 1 week.
+
+SECTION: CONTRAINDICATIONS
+Concomitant MAOIs, pimozide.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Suicidal thinking in young adults. Dose-dependent QT prolongation, serotonin syndrome.

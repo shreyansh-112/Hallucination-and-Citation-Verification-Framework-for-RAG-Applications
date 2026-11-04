@@ -1,0 +1,12 @@
+DOCUMENT: TOBRAMYCIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Pseudomonas aeruginosa infections, cystic fibrosis pulmonary exacerbations, septicemia.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 3-5 mg/kg/day divided q8h IV/IM; inhalation: 300 mg q12h for 28-day cycles in CF. TDM required.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to aminoglycosides.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Nephrotoxicity, ototoxicity, neuromuscular blockade.

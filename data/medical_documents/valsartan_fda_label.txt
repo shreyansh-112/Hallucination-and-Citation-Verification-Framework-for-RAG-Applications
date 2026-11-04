@@ -1,0 +1,12 @@
+DOCUMENT: VALSARTAN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, heart failure (NYHA II-IV), post-myocardial infarction LV dysfunction.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Hypertension: 80 mg to 320 mg once daily. Heart failure: 40 mg twice daily, titrate to 160 mg twice daily.
+
+SECTION: CONTRAINDICATIONS
+Pregnancy, co-administration with aliskiren in diabetes.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Fetal toxicity, hypotension, hyperkalemia, acute renal impairment.

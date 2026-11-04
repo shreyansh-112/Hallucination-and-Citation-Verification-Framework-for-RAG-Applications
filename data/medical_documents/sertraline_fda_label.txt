@@ -1,0 +1,12 @@
+DOCUMENT: SERTRALINE HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Major depressive disorder, OCD, panic disorder, PTSD, social anxiety, PMDD.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Initial: 50 mg once daily in morning or evening. Titrate by 25-50 mg weekly to max 200 mg once daily.
+
+SECTION: CONTRAINDICATIONS
+Concomitant MAOIs (within 14 days) - fatal serotonin syndrome. Concomitant pimozide.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Suicidal thoughts and behaviors in children and young adults. Serotonin syndrome, abnormal bleeding.

@@ -1,0 +1,12 @@
+DOCUMENT: FINASTERIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Benign prostatic hyperplasia (5 mg), male pattern hair loss (1 mg).
+
+SECTION: DOSAGE AND ADMINISTRATION
+BPH: 5 mg orally once daily. Hair loss: 1 mg once daily. At least 6 months therapy needed to assess response.
+
+SECTION: CONTRAINDICATIONS
+PREGNANCY: Contraindicated in women who are or may become pregnant (fetal male genital abnormalities).
+
+SECTION: WARNINGS AND PRECAUTIONS
+Pregnant women must not handle crushed or broken tablets due to transdermal absorption risk. Decreases serum PSA by ~50% (adjust for cancer screening).

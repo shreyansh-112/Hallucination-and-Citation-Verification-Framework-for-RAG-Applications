@@ -1,0 +1,12 @@
+DOCUMENT: VERAPAMIL HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Angina, arrhythmias (supraventricular tachycardia, AF rate control), hypertension.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Oral: 80 mg to 120 mg three times daily (ER: 120-480 mg once daily). IV: 5 mg to 10 mg bolus over 2 minutes.
+
+SECTION: CONTRAINDICATIONS
+Severe LV dysfunction, cardiogenic shock, second- or third-degree AV block, sick sinus syndrome, Wolff-Parkinson-White with AF.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Severe bradycardia, heart failure exacerbation, hypotension, marked constipation.

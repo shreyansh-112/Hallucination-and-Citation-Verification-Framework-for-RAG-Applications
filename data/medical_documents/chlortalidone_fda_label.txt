@@ -1,0 +1,12 @@
+DOCUMENT: CHLORTALIDONE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, edema associated with congestive heart failure and renal disease.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Hypertension: 12.5 mg to 25 mg once daily in the morning, max 50 mg/day. Long duration of action (48-72h).
+
+SECTION: CONTRAINDICATIONS
+Anuria, hypersensitivity to sulfonamides.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Severe hypokalemia, hyponatremia, hypomagnesemia, hyperuricemia.

@@ -1,0 +1,12 @@
+DOCUMENT: CARBAMAZEPINE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Epilepsy (partial, generalized tonic-clonic), trigeminal neuralgia, bipolar disorder.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Initial: 200 mg twice daily, titrate by 200 mg/day weekly to 800-1200 mg/day in divided doses. TDM target: 4-12 mcg/mL.
+
+SECTION: CONTRAINDICATIONS
+Bone marrow depression, concomitant MAOIs, hypersensitivity to TCAs.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Aplastic anemia and agranulocytosis. Severe dermatologic reactions (SJS/TEN) strongly linked to HLA-B*1502 allele.

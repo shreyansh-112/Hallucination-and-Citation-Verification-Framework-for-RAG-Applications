@@ -1,0 +1,12 @@
+DOCUMENT: NITROGLYCERIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Acute relief of an attack or prophylaxis of angina pectoris.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Sublingual tablet: 0.3 mg to 0.6 mg under tongue at first sign of anginal attack. Repeat q5min up to 3 doses. Seek emergency care if unresolved.
+
+SECTION: CONTRAINDICATIONS
+Concurrent PDE-5 inhibitors (sildenafil, vardenafil, tadalafil). Severe anemia, increased intracranial pressure, circulatory shock.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Severe hypotension, paradoxical bradycardia, severe throbbing headache.

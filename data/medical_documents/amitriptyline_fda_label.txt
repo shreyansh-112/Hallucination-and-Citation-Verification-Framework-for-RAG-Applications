@@ -1,0 +1,12 @@
+DOCUMENT: AMITRIPTYLINE HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Major depressive disorder, neuropathic pain, migraine prophylaxis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Depression: 25 mg to 50 mg at bedtime, titrate to 100-200 mg/day (max 300 mg/day inpatient). Neuropathic pain/migraine: 10-25 mg at bedtime.
+
+SECTION: CONTRAINDICATIONS
+Concomitant MAOIs. Acute recovery phase post-myocardial infarction.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Cardiotoxicity (arrhythmias, QT prolongation, heart block), severe anticholinergic toxicity, fatal overdose in small quantities.

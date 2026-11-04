@@ -1,0 +1,12 @@
+DOCUMENT: FEXOFENADINE HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Seasonal allergic rhinitis, chronic idiopathic urticaria.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults & children >=12y: 60 mg twice daily or 180 mg once daily with water (avoid taking with fruit juices like grapefruit/orange).
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to fexofenadine.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Fruit juices significantly decrease fexofenadine bioavailability by inhibiting OATP1A2.

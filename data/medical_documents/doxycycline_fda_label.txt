@@ -1,0 +1,13 @@
+DOCUMENT: DOXYCYCLINE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Rickettsial infections, Lyme disease, chlamydia, anthrax, community pneumonia, malaria prophylaxis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 100 mg twice daily (q12h) or 200 mg day 1 then 100 mg once daily. Lyme: 100 mg q12h for 14-21 days.
+Pediatrics < 8y: use with caution due to tooth staining.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to tetracyclines. Avoid in second and third trimesters of pregnancy.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Permanent tooth discoloration in children <8 years, photosensitivity, esophageal ulceration (take with full glass of water upright).

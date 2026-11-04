@@ -1,0 +1,12 @@
+DOCUMENT: CIPROFLOXACIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Complicated UTIs, pyelonephritis, infectious diarrhea, bone/joint infections, anthrax prophylaxis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 250 mg to 500 mg q12h (severe/bone: 750 mg q12h) for 7-14 days. Renal adjust for CrCl < 50 mL/min.
+
+SECTION: CONTRAINDICATIONS
+Concomitant administration with tizanidine (causes severe hypotension). Hypersensitivity to fluoroquinolones.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Tendon rupture (Achilles), peripheral neuropathy, CNS toxicities, myasthenia gravis exacerbation.

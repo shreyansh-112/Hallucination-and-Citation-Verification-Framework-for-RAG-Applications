@@ -1,0 +1,17 @@
+.DS_Store
+.vscode/
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+.cache/
+data/chroma/
+
+node_modules/
+frontend/dist/

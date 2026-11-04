@@ -1,0 +1,12 @@
+DOCUMENT: TRIMETHOPRIM-SULFAMETHOXAZOLE (TMP-SMX) FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+UTIs, otitis media, PCP pneumonia, shigellosis, MRSA skin infections.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 1 to 2 Double Strength (DS: 160/800 mg) tablets q12h. PCP treatment: 15-20 mg/kg/day (TMP) divided q6h.
+
+SECTION: CONTRAINDICATIONS
+Infants < 2 months (kernicterus). Severe renal impairment (CrCl < 15), megaloblastic anemia.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Severe cutaneous reactions (Stevens-Johnson syndrome, TEN), hyperkalemia, bone marrow suppression.

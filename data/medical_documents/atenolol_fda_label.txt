@@ -1,0 +1,12 @@
+DOCUMENT: ATENOLOL FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, angina pectoris, post-myocardial infarction.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Hypertension / Angina: 50 mg once daily, up to 100 mg once daily. Renal adjustment required for CrCl < 35 mL/min.
+
+SECTION: CONTRAINDICATIONS
+Sinus bradycardia, heart block greater than first degree, cardiogenic shock, overt heart failure.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Abrupt cessation causes severe rebound ischemia and arrhythmias. Bronchospasm in respiratory disease.

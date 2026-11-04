@@ -1,0 +1,12 @@
+DOCUMENT: GLICLAZIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Type 2 diabetes mellitus glycemic control.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Standard: 80 mg to 320 mg daily in divided doses. Modified-release (MR): 30 mg to 120 mg once daily with breakfast.
+
+SECTION: CONTRAINDICATIONS
+Type 1 diabetes, diabetic ketoacidosis, severe renal or hepatic failure, pregnancy/lactation.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Hypoglycemia, weight gain, cutaneous hypersensitivity.

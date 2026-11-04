@@ -1,0 +1,12 @@
+DOCUMENT: FENOFIBRATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Severe hypertriglyceridemia (reduces risk of pancreatitis), primary hypercholesterolemia.
+
+SECTION: DOSAGE AND ADMINISTRATION
+48 mg to 145 mg once daily with meals depending on specific formulation.
+
+SECTION: CONTRAINDICATIONS
+Severe renal impairment (eGFR < 30 mL/min), active gallbladder disease, severe hepatic impairment, nursing mothers.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Myopathy and rhabdomyolysis (risk increased with statins), cholelithiasis, pancreatitis.

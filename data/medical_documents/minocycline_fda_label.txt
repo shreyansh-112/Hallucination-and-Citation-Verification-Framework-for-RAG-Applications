@@ -1,0 +1,12 @@
+DOCUMENT: MINOCYCLINE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Acne vulgaris, skin and soft tissue infections, rickettsial diseases.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 100 mg q12h or 50 mg q6h for infections; 50 mg to 100 mg daily for acne.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to tetracyclines. Pregnancy and pediatric patients <8 years.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Vestibular side effects (dizziness, ataxia), hyperpigmentation, lupus-like syndrome.

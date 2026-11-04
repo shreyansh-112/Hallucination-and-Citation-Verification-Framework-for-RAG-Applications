@@ -1,0 +1,12 @@
+DOCUMENT: FLUCONAZOLE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Vaginal candidiasis, oropharyngeal/esophageal candidiasis, cryptococcal meningitis, systemic candidiasis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Vaginal: 150 mg single oral dose. Oropharyngeal: 200 mg Day 1, then 100 mg daily for 2 weeks. Cryptococcal meningitis: 400 mg daily.
+
+SECTION: CONTRAINDICATIONS
+Concomitant terfenadine, astemizole, pimozide, or quinidine. Hypersensitivity to azoles.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Hepatic toxicity (rarely fatal hepatic necrosis), QT prolongation and torsades de pointes, embryo-fetal toxicity in high doses.

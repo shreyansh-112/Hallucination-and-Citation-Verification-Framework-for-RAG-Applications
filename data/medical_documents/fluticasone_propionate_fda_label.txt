@@ -1,0 +1,12 @@
+DOCUMENT: FLUTICASONE PROPIONATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Maintenance treatment of asthma, allergic rhinitis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Inhalation: 88 mcg to 880 mcg twice daily depending on prior therapy. Nasal spray: 1 to 2 sprays in each nostril once daily.
+
+SECTION: CONTRAINDICATIONS
+Primary treatment of status asthmaticus or acute episodes of asthma. Severe milk protein allergy (dry powder).
+
+SECTION: WARNINGS AND PRECAUTIONS
+Oropharyngeal candidiasis (rinse mouth after use), immunosuppression, HPA axis suppression with high doses.

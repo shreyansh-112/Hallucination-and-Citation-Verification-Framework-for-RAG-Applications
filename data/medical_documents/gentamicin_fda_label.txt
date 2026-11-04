@@ -1,0 +1,12 @@
+DOCUMENT: GENTAMICIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Severe Gram-negative infections (Pseudomonas, Enterobacter, Klebsiella), synergy for endocarditis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 3-5 mg/kg/day divided q8h OR once-daily extended 5-7 mg/kg q24h. TDM mandatory (peak 5-10 mcg/mL, trough < 2 mcg/mL).
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to aminoglycosides. Myasthenia gravis.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Nephrotoxicity (acute renal failure) and irreversible ototoxicity (vestibular/cochlear).

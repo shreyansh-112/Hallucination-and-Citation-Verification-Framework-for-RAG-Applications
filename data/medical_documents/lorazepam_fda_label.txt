@@ -1,0 +1,12 @@
+DOCUMENT: LORAZEPAM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Anxiety, insomnia due to anxiety, pre-anesthetic sedation, status epilepticus.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Anxiety: 1 mg to 3 mg daily in 2-3 divided doses (max 10 mg/day). Status epilepticus: 4 mg IV slow bolus over 2 minutes.
+
+SECTION: CONTRAINDICATIONS
+Acute narrow-angle glaucoma, severe respiratory insufficiency, sleep apnea, hypersensitivity.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Concomitant opioid toxicity, severe sedation, respiratory arrest, propylene glycol toxicity with continuous IV infusion.

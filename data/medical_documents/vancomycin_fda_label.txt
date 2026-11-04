@@ -1,0 +1,13 @@
+DOCUMENT: VANCOMYCIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+MRSA bacteremia, endocarditis, osteomyelitis, pneumonia. Oral form strictly for C. diff.
+
+SECTION: DOSAGE AND ADMINISTRATION
+IV: 15-20 mg/kg q8-12h targeting trough 15-20 mcg/mL. Mandatory TDM.
+Oral: 125 mg to 500 mg four times daily for C. difficile ONLY (not absorbed systemically).
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to vancomycin.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Nephrotoxicity, ototoxicity, Red Man Syndrome from rapid infusion (must infuse over >=60 minutes).

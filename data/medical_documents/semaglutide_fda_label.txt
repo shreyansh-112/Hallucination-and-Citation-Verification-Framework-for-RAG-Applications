@@ -1,0 +1,12 @@
+DOCUMENT: SEMAGLUTIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Type 2 diabetes glycemic control, reduction of MACE in T2D + CVD, chronic weight management.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Subcutaneous: 0.25 mg once weekly for 4 weeks, then 0.5 mg once weekly. May titrate to 1 mg, max 2 mg once weekly.
+
+SECTION: CONTRAINDICATIONS
+Black box warning: Personal or family history of Medullary Thyroid Carcinoma (MTC) or MEN 2 syndrome.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Pancreatitis, diabetic retinopathy complications, acute kidney injury from dehydration, gastroparesis.

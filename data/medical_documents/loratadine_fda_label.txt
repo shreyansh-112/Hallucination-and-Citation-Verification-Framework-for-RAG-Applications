@@ -1,0 +1,12 @@
+DOCUMENT: LORATADINE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Allergic rhinitis, chronic idiopathic urticaria.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults & children >=6y: 10 mg orally once daily on an empty stomach or with meals.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to loratadine.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Headache, somnolence (at doses >10 mg), dry mouth.

@@ -1,0 +1,12 @@
+DOCUMENT: BISOPROLOL FUMARATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, chronic stable heart failure.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Hypertension: 2.5 mg to 5 mg once daily, up to 20 mg once daily. Heart failure: start 1.25 mg daily, titrate to 10 mg once daily.
+
+SECTION: CONTRAINDICATIONS
+Severe bradycardia, cardiogenic shock, second- or third-degree heart block, decompensated heart failure.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Abrupt withdrawal warning, bradycardia, fatigue.

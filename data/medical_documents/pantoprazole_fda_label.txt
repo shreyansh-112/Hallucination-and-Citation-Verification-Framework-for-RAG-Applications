@@ -1,0 +1,12 @@
+DOCUMENT: PANTOPRAZOLE SODIUM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Erosive esophagitis associated with GERD, pathological hypersecretion.
+
+SECTION: DOSAGE AND ADMINISTRATION
+40 mg orally once daily before a meal for up to 8 weeks. Hypersecretory: 40 mg twice daily up to 240 mg/day.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to pantoprazole. Concomitant rilpivirine.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Acute tubulointerstitial nephritis, Clostridioides difficile-associated diarrhea, hypomagnesemia.

@@ -1,0 +1,12 @@
+DOCUMENT: MORPHINE SULFATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Moderate to severe acute and chronic pain.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults (naive): Oral 10 mg to 20 mg q4h as needed; IV 2 mg to 5 mg q3-4h titrated to response.
+
+SECTION: CONTRAINDICATIONS
+Significant respiratory depression, acute bronchial asthma, paralytic ileus.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Life-threatening respiratory depression, addiction, neonatal opioid withdrawal.

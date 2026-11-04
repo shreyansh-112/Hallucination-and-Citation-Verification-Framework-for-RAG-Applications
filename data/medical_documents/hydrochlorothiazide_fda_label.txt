@@ -1,0 +1,12 @@
+DOCUMENT: HYDROCHLOROTHIAZIDE (HCTZ) FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, edema associated with heart failure and renal dysfunction.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Hypertension: 12.5 mg to 25 mg once daily (max 50 mg/day). Edema: 25 mg to 100 mg daily.
+
+SECTION: CONTRAINDICATIONS
+Anuria, hypersensitivity to sulfonamide-derived drugs.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Hypokalemia, hyponatremia, hyperuricemia (gout attacks), hyperglycemia, photosensitivity.

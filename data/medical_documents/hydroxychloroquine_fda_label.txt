@@ -1,0 +1,12 @@
+DOCUMENT: HYDROXYCHLOROQUINE SULFATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Systemic lupus erythematosus, rheumatoid arthritis, malaria treatment and prophylaxis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Lupus / RA: 200 mg to 400 mg daily as a single dose or in 2 divided doses. Max daily dose: 5 mg/kg/day actual body weight to prevent retinopathy.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to 4-aminoquinoline compounds. Pre-existing retinal disease / maculopathy.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Irreversible retinal toxicity (bull's-eye retinopathy) with long-term use. Cardiomyopathy, QT prolongation.

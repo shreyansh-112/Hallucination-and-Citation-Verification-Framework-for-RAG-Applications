@@ -1,0 +1,12 @@
+DOCUMENT: SILDENAFIL CITRATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Erectile dysfunction (25-100 mg), pulmonary arterial hypertension (Revatio 20 mg TID).
+
+SECTION: DOSAGE AND ADMINISTRATION
+ED: 50 mg orally approximately 1 hour before sexual activity (range 25 mg to 100 mg, max once daily). PAH: 20 mg three times daily.
+
+SECTION: CONTRAINDICATIONS
+CONCOMITANT NITRATES (nitroglycerin, isosorbide) OR GUANYLATE CYCLASE STIMULATORS (riociguat) - causes fatal profound hypotension.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Severe sudden hypotension with nitrates, priapism (erection > 4 hours requires emergency treatment), sudden hearing loss, optic neuropathy.

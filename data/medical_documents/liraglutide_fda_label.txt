@@ -1,0 +1,12 @@
+DOCUMENT: LIRAGLUTIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Type 2 diabetes glycemic control, cardiovascular risk reduction in T2D, chronic weight management.
+
+SECTION: DOSAGE AND ADMINISTRATION
+0.6 mg daily SQ for 1 week, then 1.2 mg daily. May increase to 1.8 mg daily (up to 3.0 mg daily for weight management).
+
+SECTION: CONTRAINDICATIONS
+Medullary thyroid carcinoma history, MEN 2 syndrome, pregnancy.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Thyroid C-cell tumors, pancreatitis, acute gallbladder disease, severe hypoglycemia with sulfonylureas.

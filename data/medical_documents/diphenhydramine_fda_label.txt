@@ -1,0 +1,12 @@
+DOCUMENT: DIPHENHYDRAMINE HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Allergic reactions, motion sickness, Parkinsonism, sleep aid.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 25 mg to 50 mg orally q4-6h as needed (max 300 mg/24 hours). Anaphylaxis adjunctive: 25-50 mg IV/IM.
+
+SECTION: CONTRAINDICATIONS
+Neonates, premature infants, nursing mothers. Concomitant MAOIs.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Marked drowsiness, cognitive impairment, anticholinergic toxicity (dry mouth, urinary retention, blurred vision), elderly delirium.

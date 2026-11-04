@@ -1,0 +1,12 @@
+DOCUMENT: WARFARIN SODIUM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Venous thromboembolism (DVT/PE), atrial fibrillation, mechanical cardiac valve replacement.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Titrated strictly to target INR (typically 2.0-3.0; 2.5-3.5 for mechanical mitral valves). Typical start: 2 mg to 5 mg once daily.
+
+SECTION: CONTRAINDICATIONS
+PREGNANCY (Boxed warning: fetal hemorrhage, fatal malformations). Active bleeding, hemorrhagic blood dyscrasias, malignant hypertension.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Major or fatal bleeding. Abundant CYP2C9/CYP3A4 drug interactions. Warfarin-induced tissue necrosis.

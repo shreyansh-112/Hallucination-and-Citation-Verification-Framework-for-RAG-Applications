@@ -1,0 +1,12 @@
+DOCUMENT: CETIRIZINE HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Seasonal and perennial allergic rhinitis, chronic idiopathic urticaria.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults & children >=6y: 5 mg to 10 mg orally once daily. Renal impairment (CrCl <= 30): 5 mg once daily.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to cetirizine or hydroxyzine.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Somnolence, sedation, fatigue, dry mouth. Avoid combining with alcohol or CNS depressants.

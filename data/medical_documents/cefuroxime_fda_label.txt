@@ -1,0 +1,13 @@
+DOCUMENT: CEFUROXIME AXETIL FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Pharyngitis, otitis media, acute sinusitis, bronchitis, early Lyme disease.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 250 mg to 500 mg twice daily for 10 days. Lyme: 500 mg twice daily for 14 days.
+Pediatrics: 30 mg/kg/day divided twice daily (max 1000 mg/day).
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to cephalosporins.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Anaphylaxis, severe cutaneous adverse reactions, CDAD.

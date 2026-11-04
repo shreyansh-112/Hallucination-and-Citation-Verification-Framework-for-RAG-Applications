@@ -1,0 +1,12 @@
+DOCUMENT: METOPROLOL TARTRATE / SUCCINATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, angina pectoris, post-MI hemodynamically stable, heart failure (succinate ER).
+
+SECTION: DOSAGE AND ADMINISTRATION
+Tartrate: 50 mg to 200 mg twice daily. Succinate ER (Heart failure): 25 mg daily, titrate q2weeks to target 200 mg once daily.
+
+SECTION: CONTRAINDICATIONS
+Severe bradycardia (<45 bpm), 2nd/3rd degree AV block, cardiogenic shock, decompensated heart failure.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Abrupt cessation precipitates severe angina exacerbation and MI; taper over 1-2 weeks. Masked hypoglycemia.

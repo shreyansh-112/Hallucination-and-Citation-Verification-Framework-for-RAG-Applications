@@ -1,0 +1,12 @@
+DOCUMENT: MEROPENEM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Complicated intra-abdominal infections, complicated skin infections, bacterial meningitis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 500 mg to 1 g IV q8h. Meningitis / severe Pseudomonas: 2 g IV q8h. Renal adjust for CrCl <= 50 mL/min.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to carbapenems, severe anaphylaxis to beta-lactams.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Seizure risk, especially in renal failure. Concomitant valproic acid reduces valproate levels drastically, provoking seizures.

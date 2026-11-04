@@ -1,0 +1,12 @@
+DOCUMENT: LOSARTAN POTASSIUM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, diabetic nephropathy in type 2 diabetes, stroke reduction in LVH.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Hypertension: 50 mg once daily (max 100 mg once daily or divided twice daily). Nephropathy: 50 mg to 100 mg once daily.
+
+SECTION: CONTRAINDICATIONS
+PREGNANCY (Boxed warning: fetal renal failure and death). Co-administration with aliskiren in diabetes.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Fetal toxicity, hypotension in volume-depleted patients, hyperkalemia, renal deterioration.

@@ -1,0 +1,12 @@
+DOCUMENT: CLONIDINE HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, ADHD (extended-release).
+
+SECTION: DOSAGE AND ADMINISTRATION
+Oral: 0.1 mg twice daily up to 0.1 mg to 0.8 mg daily in divided doses. Transdermal: 0.1-0.3 mg/day patch changed weekly.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to clonidine.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Severe rebound hypertensive crisis upon abrupt cessation (must taper over 2-4 days). Severe sedation, dry mouth, bradycardia.

@@ -1,0 +1,12 @@
+DOCUMENT: SITAGLIPTIN PHOSPHATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Type 2 diabetes mellitus glycemic control.
+
+SECTION: DOSAGE AND ADMINISTRATION
+100 mg orally once daily. Renal adjustment: eGFR 30 to <45 mL/min: 50 mg daily; eGFR < 30 mL/min: 25 mg daily.
+
+SECTION: CONTRAINDICATIONS
+Severe hypersensitivity to sitagliptin (anaphylaxis, angioedema).
+
+SECTION: WARNINGS AND PRECAUTIONS
+Acute pancreatitis (including necrotizing/fatal), severe disabling joint pain, bullous pemphigoid.

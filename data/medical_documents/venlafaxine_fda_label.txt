@@ -1,0 +1,12 @@
+DOCUMENT: VENLAFAXINE HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Major depressive disorder, generalized anxiety disorder, social anxiety, panic disorder.
+
+SECTION: DOSAGE AND ADMINISTRATION
+XR: 75 mg once daily, titrate by 75 mg q4days to max 225 mg/day (immediate release up to 375 mg/day in severe inpatient depression).
+
+SECTION: CONTRAINDICATIONS
+Concomitant MAOIs within 14 days (allow 7-day washout before MAOI).
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Suicidality. Sustained hypertension, severe withdrawal syndrome upon abrupt cessation, serotonin syndrome.

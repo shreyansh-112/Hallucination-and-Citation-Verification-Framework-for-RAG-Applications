@@ -1,0 +1,12 @@
+DOCUMENT: DEXAMETHASONE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Cerebral edema, severe inflammatory/allergic conditions, COVID-19 with respiratory support, multiple myeloma.
+
+SECTION: DOSAGE AND ADMINISTRATION
+0.75 mg to 9 mg daily orally/IV in divided doses. Cerebral edema: 10 mg IV initial then 4 mg q6h. COVID-19: 6 mg daily for up to 10 days.
+
+SECTION: CONTRAINDICATIONS
+Systemic fungal infections, administration of live attenuated vaccines with immunosuppressive doses.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Adrenal suppression, psychiatric disturbances (steroid psychosis), opportunistic infections, hyperglycemia.

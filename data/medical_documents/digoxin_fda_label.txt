@@ -1,0 +1,12 @@
+DOCUMENT: DIGOXIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Heart failure with reduced ejection fraction, rate control in chronic atrial fibrillation.
+
+SECTION: DOSAGE AND ADMINISTRATION
+0.125 mg to 0.25 mg orally once daily. Target serum level: 0.5-0.9 ng/mL for HF. Mandatory renal dose adjustment.
+
+SECTION: CONTRAINDICATIONS
+Ventricular fibrillation, known hypersensitivity.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Digitalis toxicity (nausea, visual yellow-green halos, lethal arrhythmias). Hypokalemia and hypomagnesemia potentiate toxicity.

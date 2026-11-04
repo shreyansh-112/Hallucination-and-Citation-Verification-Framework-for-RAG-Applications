@@ -1,0 +1,13 @@
+DOCUMENT: CEFALEXIN (CEPHALEXIN) FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Skin infections, streptococcal pharyngitis, UTIs, bone infections.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 250 mg to 500 mg q6h or 500 mg q12h (max 4 g/day).
+Pediatrics: 25-50 mg/kg/day in divided doses q6h or q12h.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to cephalosporins.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Cross-reactivity in severe penicillin allergy, pseudomembranous colitis.

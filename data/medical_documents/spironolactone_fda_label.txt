@@ -1,0 +1,12 @@
+DOCUMENT: SPIRONOLACTONE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Heart failure (HFrEF NYHA II-IV), hypertension, cirrhotic ascites, primary hyperaldosteronism.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Heart failure: 12.5 mg to 25 mg once daily, titrate to 50 mg once daily if K <= 5.0. Ascites: 100 mg to 400 mg daily.
+
+SECTION: CONTRAINDICATIONS
+Hyperkalemia (serum potassium > 5.0 mEq/L), Addison's disease, concurrent eplerenone.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Severe life-threatening hyperkalemia, gynecomastia and menstrual irregularities.

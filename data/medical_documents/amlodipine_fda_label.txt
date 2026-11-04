@@ -1,0 +1,12 @@
+DOCUMENT: AMLODIPINE BESYLATE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, chronic stable angina, vasospastic (Prinzmetal's) angina.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Hypertension / Angina: 5 mg once daily, max 10 mg once daily. Elderly or hepatic impairment: 2.5 mg once daily.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to amlodipine or dihydropyridines.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Peripheral edema (dose-dependent), hypotension, worsening angina upon initiation in severe CAD.

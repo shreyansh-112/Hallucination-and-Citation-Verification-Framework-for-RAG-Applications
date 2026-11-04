@@ -1,0 +1,12 @@
+DOCUMENT: GLIPIZIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Type 2 diabetes mellitus glycemic control.
+
+SECTION: DOSAGE AND ADMINISTRATION
+5 mg daily before breakfast, titrate by 2.5-5 mg to max 40 mg/day (doses >15 mg divided). XL: 5 mg to 20 mg once daily.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to sulfonamides, type 1 diabetes, diabetic ketoacidosis.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Severe hypoglycemia, especially in elderly or renal impairment. Increased cardiovascular mortality associated with sulfonylureas.

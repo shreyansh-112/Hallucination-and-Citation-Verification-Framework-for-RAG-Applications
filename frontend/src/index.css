@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+.theme-light {
+  color-scheme: light;
+  background-color: #f3f7f6;
+  color: #142522;
+}
+
+.theme-light [class*="bg-slate-950"] {
+  background-color: #edf3f1 !important;
+}
+
+.theme-light [class*="bg-slate-900"] {
+  background-color: #ffffff !important;
+}
+
+.theme-light [class*="bg-slate-800"] {
+  background-color: #e4edeb !important;
+}
+
+.theme-light [class~="text-white"] {
+  color: #142522 !important;
+}
+
+.theme-light [class~="text-slate-100"],
+.theme-light [class~="text-slate-200"] {
+  color: #243a35 !important;
+}
+
+.theme-light [class~="text-slate-300"] {
+  color: #405650 !important;
+}
+
+.theme-light [class~="text-slate-400"] {
+  color: #5b6f69 !important;
+}
+
+.theme-light [class~="text-slate-500"],
+.theme-light [class~="text-slate-600"] {
+  color: #647772 !important;
+}
+
+.theme-light [class*="border-slate-800"],
+.theme-light [class*="border-slate-700"] {
+  border-color: #d3dfdc !important;
+}
+
+.theme-light [class*="divide-slate-800"] > :not(:first-child) {
+  border-color: #d3dfdc !important;
+}
+
+.theme-light [class*="hover:bg-slate-800"]:hover {
+  background-color: #dce8e5 !important;
+}
+
+.theme-light [class*="hover:text-white"]:hover {
+  color: #142522 !important;
+}
+
+.theme-light ::placeholder {
+  color: #71837e;
+}
+
+.theme-light ::-webkit-scrollbar-track {
+  background: #e7efed;
+}
+
+.theme-light ::-webkit-scrollbar-thumb {
+  background: #a7bbb5;
+}
+
+/* Custom scrollbar for sleek clinical aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0d9488;
+}

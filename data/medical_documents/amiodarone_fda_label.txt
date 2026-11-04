@@ -1,0 +1,12 @@
+DOCUMENT: AMIODARONE HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Life-threatening recurrent ventricular fibrillation or hemodynamically unstable ventricular tachycardia.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Loading: 800 mg to 1600 mg/day in divided doses for 1-3 weeks; maintenance: 200 mg to 400 mg once daily.
+
+SECTION: CONTRAINDICATIONS
+Cardiogenic shock, severe sinus-node dysfunction with marked sinus bradycardia, second- or third-degree AV block.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Pulmonary toxicity (fatal interstitial pneumonitis/fibrosis), hepatotoxicity, proarrhythmic effects (QT prolongation).

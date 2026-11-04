@@ -1,0 +1,12 @@
+DOCUMENT: ACYCLOVIR FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Herpes simplex genitalis, herpes zoster (shingles), varicella (chickenpox), HSV encephalitis.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Zoster: 800 mg orally 5 times daily for 7 to 10 days. Genital HSV: 200 mg 5 times daily or 400 mg 3 times daily for 7-10 days. IV: 5-10 mg/kg q8h.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to acyclovir or valacyclovir.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Renal failure from crystalline nephropathy (maintain adequate hydration and infuse IV over >=1 hour), neurotoxicity (tremors, encephalopathy).

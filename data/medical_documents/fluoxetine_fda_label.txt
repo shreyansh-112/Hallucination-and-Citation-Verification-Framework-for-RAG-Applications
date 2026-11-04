@@ -1,0 +1,12 @@
+DOCUMENT: FLUOXETINE HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Major depressive disorder, OCD, bulimia nervosa, panic disorder.
+
+SECTION: DOSAGE AND ADMINISTRATION
+20 mg once daily in morning. Titrate to max 80 mg/day (60 mg/day for bulimia). Long half-life (requires 5-week washout before MAOI).
+
+SECTION: CONTRAINDICATIONS
+Concomitant MAOIs, thioridazine, pimozide.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Suicidality in youth. Serotonin syndrome, QT prolongation, activation of mania.

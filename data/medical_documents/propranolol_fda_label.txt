@@ -1,0 +1,12 @@
+DOCUMENT: PROPRANOLOL HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, angina, cardiac arrhythmias, migraine prophylaxis, essential tremor, pheochromocytoma.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Hypertension: 40 mg twice daily up to 160-240 mg/day. Migraine: 80 mg to 240 mg daily in divided doses. Tremor: 40 mg twice daily.
+
+SECTION: CONTRAINDICATIONS
+Bronchial asthma or bronchospasm, sinus bradycardia, cardiogenic shock, second- or third-degree AV block.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Severe bronchoconstriction in asthma, masked hypoglycemia, rebound myocardial ischemia upon sudden cessation.

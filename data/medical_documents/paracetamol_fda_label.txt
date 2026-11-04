@@ -1,0 +1,13 @@
+DOCUMENT: PARACETAMOL (ACETAMINOPHEN) FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Mild to moderate pain, fever reduction.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 500 mg to 1000 mg q4-6h as needed. Max daily dose: 4000 mg in 24 hours.
+Pediatrics: Strictly 10 mg/kg to 15 mg/kg per dose q4-6h (max 5 doses/24h). Never give 1000 mg to a child.
+
+SECTION: CONTRAINDICATIONS
+Severe active hepatic impairment or severe active liver disease.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Acute liver failure risk on overdose (>4000 mg/day).

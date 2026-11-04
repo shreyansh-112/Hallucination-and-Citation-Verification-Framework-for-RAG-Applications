@@ -1,0 +1,12 @@
+DOCUMENT: NAPROXEN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Osteoarthritis, rheumatoid arthritis, ankylosing spondylitis, acute gout, pain.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 250 mg to 500 mg twice daily (q12h) or 500 mg initial then 250 mg q6-8h. Max 1250 mg day 1, then 1000 mg/day.
+
+SECTION: CONTRAINDICATIONS
+Severe renal failure (CrCl < 30 mL/min), active GI bleeding, post-CABG surgery, third trimester pregnancy.
+
+SECTION: WARNINGS AND PRECAUTIONS
+GI ulceration and bleeding, cardiovascular thrombotic events.

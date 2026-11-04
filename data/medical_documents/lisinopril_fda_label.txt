@@ -1,0 +1,12 @@
+DOCUMENT: LISINOPRIL FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypertension, heart failure (HFrEF), post-myocardial infarction.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Hypertension: 10 mg to 40 mg once daily (max 80 mg/day). Heart failure: 2.5 mg to 5 mg initially, titrate to 20-40 mg daily.
+
+SECTION: CONTRAINDICATIONS
+PREGNANCY (Boxed warning: fetal toxicity/death). Angioedema history, concurrent aliskiren in diabetes.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Fatal fetal toxicity in pregnancy, angioedema of head/neck, hyperkalemia, acute kidney injury in renal artery stenosis.

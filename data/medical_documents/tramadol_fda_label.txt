@@ -1,0 +1,13 @@
+DOCUMENT: TRAMADOL HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Moderate to moderately severe pain in adults.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 50 mg to 100 mg q4-6h as needed. Max daily dose: 400 mg/24 hours.
+Pediatrics: Strictly contraindicated in children < 12 years.
+
+SECTION: CONTRAINDICATIONS
+Children under 12 years. Severe respiratory depression, acute asthma, concurrent MAOIs.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Seizure risk (lowers seizure threshold), serotonin syndrome with SSRIs, opioid addiction.

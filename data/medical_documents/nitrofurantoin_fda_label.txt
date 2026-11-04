@@ -1,0 +1,12 @@
+DOCUMENT: NITROFURANTOIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Uncomplicated urinary tract infections (cystitis) only.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Adults: 100 mg twice daily (Macrobid) with food for 7 days, or 50-100 mg q6h for 7 days. Not for pyelonephritis.
+
+SECTION: CONTRAINDICATIONS
+Severe renal impairment (CrCl < 30 mL/min). Term pregnancy (38-42 weeks), neonates < 1 month.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Pulmonary fibrosis/toxicity (acute or chronic), peripheral neuropathy, hepatotoxicity.

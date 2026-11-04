@@ -1,0 +1,12 @@
+DOCUMENT: CARVEDILOL FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Heart failure with reduced ejection fraction, post-MI LV dysfunction, hypertension.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Heart failure: 3.125 mg twice daily with food for 2 weeks, double q2weeks to target 25 mg twice daily (50 mg twice daily if >85 kg).
+
+SECTION: CONTRAINDICATIONS
+Bronchial asthma or severe COPD, second- or third-degree AV block, severe bradycardia (<50 bpm), cardiogenic shock, severe hepatic impairment.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Postural hypotension, bradycardia, worsening heart failure during initiation. Masked hypoglycemia.

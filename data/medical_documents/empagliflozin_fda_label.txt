@@ -1,0 +1,12 @@
+DOCUMENT: EMPAGLIFOZIN FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Type 2 diabetes glycemic control, cardiovascular mortality reduction in T2D + CVD, heart failure.
+
+SECTION: DOSAGE AND ADMINISTRATION
+10 mg once daily in morning. May increase to 25 mg once daily. Not recommended if eGFR < 20 mL/min/1.73m2.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to empagliflozin. Dialysis.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Euglycemic ketoacidosis, necrotizing fasciitis of perineum (Fournier's gangrene), urosepsis, pyelonephritis, hypotension.

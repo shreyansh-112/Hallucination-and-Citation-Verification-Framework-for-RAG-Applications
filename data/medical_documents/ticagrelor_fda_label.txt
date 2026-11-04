@@ -1,0 +1,12 @@
+DOCUMENT: TICAGRELOR FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Acute coronary syndrome, secondary prevention of cardiovascular events in prior MI.
+
+SECTION: DOSAGE AND ADMINISTRATION
+ACS: 180 mg loading dose, then 90 mg twice daily for 1 year with maintenance aspirin <= 100 mg daily (higher aspirin doses reduce efficacy).
+
+SECTION: CONTRAINDICATIONS
+Active pathological bleeding, history of intracranial hemorrhage, severe hepatic impairment.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Significant bleeding. Maintenance aspirin doses > 100 mg daily decrease efficacy of ticagrelor. Dyspnea.

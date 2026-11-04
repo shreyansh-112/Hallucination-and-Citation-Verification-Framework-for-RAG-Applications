@@ -1,0 +1,12 @@
+DOCUMENT: BUDESONIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Asthma maintenance, allergic rhinitis, Crohn's disease (oral enteric formulation).
+
+SECTION: DOSAGE AND ADMINISTRATION
+Inhalation: 180 mcg to 720 mcg twice daily. Oral for Crohn's: 9 mg once daily in morning for up to 8 weeks.
+
+SECTION: CONTRAINDICATIONS
+Primary treatment of status asthmaticus or acute bronchospasm.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Localized fungal infections of mouth/pharynx, reduced bone density, glaucoma/cataracts.

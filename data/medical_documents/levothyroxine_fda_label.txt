@@ -1,0 +1,12 @@
+DOCUMENT: LEVOTHYROXINE SODIUM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Hypothyroidism (primary, secondary, tertiary), TSH suppression in thyroid cancer.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Full replacement: ~1.6 mcg/kg/day orally on an empty stomach with water 30-60 min before breakfast. Elderly/CAD: start 12.5-25 mcg daily.
+
+SECTION: CONTRAINDICATIONS
+Uncorrected adrenal insufficiency (precipitates acute adrenal crisis). Acute myocardial infarction.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Do not use for weight loss or obesity. Overtreatment causes arrhythmias, angina, bone demineralization.

@@ -1,0 +1,12 @@
+DOCUMENT: ONDANSETRON FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Chemotherapy-induced nausea/vomiting (CINV), radiotherapy nausea, postoperative nausea/vomiting.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Chemotherapy: 8 mg to 24 mg single or divided doses. PONV: 4 mg IV single or 16 mg oral 1h pre-anesthesia. Max 8 mg/day in severe hepatic impairment.
+
+SECTION: CONTRAINDICATIONS
+Concomitant apomorphine (causes profound hypotension and syncope). Hypersensitivity.
+
+SECTION: WARNINGS AND PRECAUTIONS
+QT interval prolongation and torsades de pointes, serotonin syndrome.

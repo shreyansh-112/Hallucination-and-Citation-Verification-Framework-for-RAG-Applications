@@ -1,0 +1,13 @@
+DOCUMENT: LOPERAMIDE HYDROCHLORIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Acute non-specific diarrhea, chronic diarrhea in IBD.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Initial: 4 mg orally, then 2 mg after each unformed stool. Max: 16 mg/day (8 mg/day OTC).
+Pediatrics: Strictly contraindicated in children < 2 years.
+
+SECTION: CONTRAINDICATIONS
+Children under 2 years. Acute dysentery (bloody stool + fever), acute ulcerative colitis, bacterial enterocolitis.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Black box warning: Torsades de pointes, cardiac arrest, and death reported with higher than recommended doses.

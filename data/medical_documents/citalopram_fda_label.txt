@@ -1,0 +1,12 @@
+DOCUMENT: CITALOPRAM HYDROBROMIDE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Major depressive disorder.
+
+SECTION: DOSAGE AND ADMINISTRATION
+20 mg once daily, max 40 mg once daily. Max 20 mg/day in patients >60 years, CYP2C19 poor metabolizers, or with hepatic impairment.
+
+SECTION: CONTRAINDICATIONS
+Concomitant MAOIs, pimozide, congenital long QT syndrome.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Dose-dependent QT prolongation and torsades de pointes (do not exceed 40 mg/day), suicidality.

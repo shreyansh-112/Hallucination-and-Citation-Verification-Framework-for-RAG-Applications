@@ -1,0 +1,12 @@
+DOCUMENT: ATORVASTATIN CALCIUM FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Primary hyperlipidemia, prevention of cardiovascular events (MI, stroke, revascularization).
+
+SECTION: DOSAGE AND ADMINISTRATION
+10 mg to 80 mg orally once daily. High-intensity therapy: 40 mg to 80 mg once daily.
+
+SECTION: CONTRAINDICATIONS
+Active liver disease, persistent unexplained transaminase elevations. Pregnancy and breastfeeding.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Myopathy and rhabdomyolysis with acute kidney injury. Hepatotoxicity. Drug interactions with strong CYP3A4 inhibitors.

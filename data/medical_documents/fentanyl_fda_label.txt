@@ -1,0 +1,12 @@
+DOCUMENT: FENTANYL FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Persistent moderate to severe chronic pain in opioid-tolerant patients only.
+
+SECTION: DOSAGE AND ADMINISTRATION
+Transdermal patch: 12 mcg/hr to 100 mcg/hr q72h. Strictly restricted to opioid-tolerant patients (>=60 mg oral morphine daily for >=1 week).
+
+SECTION: CONTRAINDICATIONS
+Opioid-naive patients, acute or postoperative pain, mild/intermittent pain.
+
+SECTION: WARNINGS AND PRECAUTIONS
+Fatal respiratory depression in non-tolerant individuals. Heat sources increase patch release lethally.

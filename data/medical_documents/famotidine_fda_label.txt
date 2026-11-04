@@ -1,0 +1,12 @@
+DOCUMENT: FAMOTIDINE FDA LABEL & CLINICAL PRESCRIBING INFORMATION
+SECTION: INDICATIONS AND USAGE
+Duodenal ulcer, benign gastric ulcer, GERD, pathological hypersecretory conditions.
+
+SECTION: DOSAGE AND ADMINISTRATION
+20 mg to 40 mg once daily at bedtime, or 20 mg twice daily. Renal adjustment: CrCl < 50 mL/min: reduce dose by 50%.
+
+SECTION: CONTRAINDICATIONS
+Hypersensitivity to famotidine or other H2-receptor antagonists.
+
+SECTION: WARNINGS AND PRECAUTIONS
+CNS effects (confusion, delirium, hallucinations) particularly in elderly or renal impairment.
